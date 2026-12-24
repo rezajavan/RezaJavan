@@ -41,3 +41,14 @@ Ranked **1st among 15,000+ candidates** in Iran's national M.Sc. entrance examin
 
 - *SCALHEALTH: Scalable Blockchain Integration for Secure IoT Healthcare Systems*
 - *A Scalable Multi-Layered Blockchain Architecture for Enhanced EHR Sharing and Drug Supply Chain Management*
+
+---
+
+## Contribution activity
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rezajavan/RezaJavan/output/github-snake-dark.svg">
+    <img src="https://raw.githubusercontent.com/rezajavan/RezaJavan/output/github-snake.svg" alt="Contribution activity animation">
+  </picture>
+</p>
